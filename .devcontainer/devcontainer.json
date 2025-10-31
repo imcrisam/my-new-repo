@@ -1,0 +1,59 @@
+{
+    "name": "devcontainer",
+    "dockerComposeFile": "docker-compose.yml",
+    "service": "app",
+    "workspaceFolder": "/workspace",
+    "postCreateCommand": "",
+    "postStartCommand": "",
+    "features": {
+        "ghcr.io/devcontainers/features/common-utils:2.5.4": {},
+        "ghcr.io/devcontainers/features/git:1": {},
+        "ghcr.io/devcontainers/features/github-cli:1": {}
+    },
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "workbench.colorTheme": "Visual Studio Dark",
+                "terminal.integrated.defaultProfile.linux": "zsh",
+                "terminal.integrated.profiles.linux": {
+                    "zsh": {
+                        "path": "/bin/zsh"
+                    }
+                }
+            },
+            "extensions": [
+                // --
+                "streetsidesoftware.code-spell-checker",
+                "eamodio.gitlens",
+                "mhutchie.git-graph",
+                "naumovs.color-highlight",
+                "shardulm94.trailing-spaces",
+                "mechatroner.rainbow-csv",
+                "christian-kohler.path-intellisense",
+                "kisstkondoros.vscode-gutter-preview",
+                //--
+                "usernamehw.errorlens",
+                "esbenp.prettier-vscode",
+                "dbaeumer.vscode-eslint",
+                "shd101wyy.markdown-preview-enhanced",
+                // IA
+                "Continue.continue",
+                "wholroyd.jinja",
+                "samuelcolvin.jinjahtml",
+                "humao.rest-client"
+            ]
+        },
+        "settings": {
+            "workbench.colorTheme": "Default Dark Modern",
+            "editor.defaultFormatter": "esbenp.prettier-vscode",
+            "material-icon-theme.enableLogging": true
+            // "continue.logging": "debug"
+        }
+    },
+    "forwardPorts": [
+        3000
+    ],
+    "hostRequirements": {
+        "gpu": true
+    }
+}
